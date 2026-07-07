@@ -12,5 +12,5 @@ I build production AI without a formal CS background. Most of my work circles on
 
 [somnus-sleepgate](https://github.com/freeze1999/somnus-sleepgate) and [agent-curfew](https://github.com/freeze1999/agent-curfew) handle the boring but expensive part: deciding when an agent should wind down, and blocking off-hours traffic at zero token cost.
 
-I also built a live e-commerce site with a custom inventory and quotation pipeline for a lighting company. The code is private since it's a real business, but it's running in production.
+I also built a live e-commerce site with a custom inventory and quotation pipeline for a real business. The code is private since it's running in production.
 
