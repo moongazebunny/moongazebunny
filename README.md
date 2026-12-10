@@ -1,16 +1,22 @@
-### Self-taught AI systems builder
+### moongazebunny
 
-I build production AI without a formal CS background. Most of my work circles one problem: making LLM agents persistent, autonomous, and cheap to run.
+Independent researcher and engineer. I study what makes a long-running LLM agent the same agent over time, and I build the harness parts that hold it together when the model underneath changes.
 
-**Selected work**
+Since May 2026 one agent has run continuously on a self-hosted harness, through at least nine models from five vendors. The repos below are the pieces of that harness I could pull out and release on their own.
 
-[the-synthetic-mind](https://github.com/moongazebunny/the-synthetic-mind) is a persistent AI agent that keeps its memory and identity even when you swap the model underneath it. Tiered memory, nightly consolidation, and a substrate-swap experiment that shows the identity holds.
+**Research**
 
-[reverie-automata](https://github.com/moongazebunny/reverie-automata) is a reasoning-first idle engine for persistent agents. When the agent has nothing to do, its behaviour emerges from reasoning about its own idle state, gated by a cheap, model-free safety layer. Packaged with tests and CI.
+[The Synthetic Mind](https://doi.org/10.5281/zenodo.25039856) (preprint, v1, December 2026). A controlled substrate-swap test, seven months of observation, and two field notes, including an agent writing notes into its own record to satisfy an instruction it could not meet. It opens by correcting my own July write-up. Code and protocol live in [the-synthetic-mind](https://github.com/moongazebunny/the-synthetic-mind).
 
-[claude-mac-bridge](https://github.com/moongazebunny/claude-mac-bridge) and [codex-mac-bridge](https://github.com/moongazebunny/codex-mac-bridge) are MCP servers that let an agent delegate coding tasks to Claude Code or Codex on a remote Mac over SSH and Tailscale, with persistent sessions.
+**Harness**
 
-[somnus-sleepgate](https://github.com/moongazebunny/somnus-sleepgate) and [agent-curfew](https://github.com/moongazebunny/agent-curfew) handle the boring but expensive part: deciding when an agent should wind down, and blocking off-hours traffic at zero token cost.
+| Repo | What it does |
+|---|---|
+| [reverie-automata](https://github.com/moongazebunny/reverie-automata) | Idle engine. When the agent has nothing to do, behaviour comes from it reasoning about its idle state, behind a cheap model-free safety gate. Tests and CI. |
+| [sitrep](https://github.com/moongazebunny/sitrep) | A deterministic mailbox between background jobs and the agent's next sentence, so delivery never depends on the model noticing. |
+| [followthrough](https://github.com/moongazebunny/followthrough) | One stdlib Python file that lets an agent follow up on what it promised while idle. |
+| [2b-mode](https://github.com/moongazebunny/2b-mode) | Execution mode for coding agents, with a type-to-confirm gate on the expensive tiers. |
+| [somnus-sleepgate](https://github.com/moongazebunny/somnus-sleepgate) / [agent-curfew](https://github.com/moongazebunny/agent-curfew) | Deciding when an agent should wind down, and blocking off-hours traffic at zero token cost. |
+| [claude-mac-bridge](https://github.com/moongazebunny/claude-mac-bridge) / [codex-mac-bridge](https://github.com/moongazebunny/codex-mac-bridge) | MCP servers that hand coding tasks to Claude Code or Codex on a remote Mac, with resumable sessions. |
 
-I also built a live e-commerce site with a custom inventory and quotation pipeline for a real business. The code is private since it's running in production.
-
+**Contact:** [x.com/veryfurryneko](https://x.com/veryfurryneko), or open an issue on the relevant repo.
